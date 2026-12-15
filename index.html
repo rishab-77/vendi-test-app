@@ -1,5 +1,35 @@
 <!doctype html>
 <html lang="en">
-  <head><meta charset="UTF-8"><title>Vendi Test App</title></head>
-  <body><main><h1>Welcome to Vendi</h1></main></body>
+  <head>
+    <meta charset="UTF-8">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="src/style.css">
+  </head>
+  <body>
+    <div id="calculator">
+      <div id="display">0</div>
+      <div class="buttons">
+        <button class="btn func" data-val="C">C</button>
+        <button class="btn func" data-val="±">±</button>
+        <button class="btn func" data-val="%">%</button>
+        <button class="btn op" data-val="/">÷</button>
+        <button class="btn" data-val="7">7</button>
+        <button class="btn" data-val="8">8</button>
+        <button class="btn" data-val="9">9</button>
+        <button class="btn op" data-val="*">×</button>
+        <button class="btn" data-val="4">4</button>
+        <button class="btn" data-val="5">5</button>
+        <button class="btn" data-val="6">6</button>
+        <button class="btn op" data-val="-">-</button>
+        <button class="btn" data-val="1">1</button>
+        <button class="btn" data-val="2">2</button>
+        <button class="btn" data-val="3">3</button>
+        <button class="btn op" data-val="+">+</button>
+        <button class="btn zero" data-val="0">0</button>
+        <button class="btn" data-val=".">.</button>
+        <button class="btn op" data-val="=">=</button>
+      </div>
+    </div>
+    <script type="module" src="src/main.js"></script>
+  </body>
 </html>
